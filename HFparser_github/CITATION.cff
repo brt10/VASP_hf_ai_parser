@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use HFparser, please cite it as below."
+title: "HFparser: hyperfine tensors and EPR field-direction couplings from VASP OUTCAR files"
+authors:
+  - family-names: Tuttle
+    given-names: Blair R.
+    affiliation: "Penn State Behrend"
+version: 1.0.0
+date-released: 2026-12-08
+license: MIT
+repository-code: "https://github.com/<your-account>/HFparser"
+keywords:
+  - hyperfine
+  - EPR
+  - VASP
+  - point defects
+  - GaN

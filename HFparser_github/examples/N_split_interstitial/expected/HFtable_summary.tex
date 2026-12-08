@@ -1,0 +1,43 @@
+\documentclass{article}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage[margin=1in]{geometry}
+\begin{document}
+
+% B || c: n = (0, 0, 1);  B || a: n = (1, 0, 0)
+% Rows only (paste between \midrule and \bottomrule):
+%   N1 & $^{14}$N & 15.6 & $-$21.8 & $-$7.1 & $-$6.1 & 60.1 & 63 & 7.3 & 27.1 & 28.1 & $-$4.9 & 10.3 & 11.4 \\
+%   N2 & $^{14}$N & 17.0 & $-$22.4 & $-$6.3 & $-$5.4 & 62.6 & 45 & 28.0 & 34.3 & 44.3 & $-$4.0 & 11.1 & 11.8 \\
+%   Ga1 & $^{69}$Ga & 100.0 & 0.7 & 82.6 & 85.9 & 131.4 & 22 & 124.5 & 16.9 & 125.7 & 89.6 & 14.1 & 90.7 \\
+%   Ga2 & $^{69}$Ga & 87.7 & 0.6 & 73.9 & 75.5 & 113.6 & 63 & 82.0 & 16.0 & 83.5 & 77.3 & 8.0 & 77.7 \\
+%   Ga3 & $^{69}$Ga & 55.3 & 0.4 & 44.5 & 46.2 & 75.2 & 88 & 45.9 & 1.3 & 46.0 & 68.3 & 12.7 & 69.5 \\
+%   Ga4 & $^{69}$Ga & 70.4 & 0.5 & 57.8 & 59.7 & 93.8 & 66 & 64.5 & 13.1 & 65.8 & 86.3 & 14.6 & 87.5 \\
+%   Ga5 & $^{69}$Ga & 22.3 & 0.2 & 20.5 & 20.7 & 25.6 & 63 & 21.6 & 2.0 & 21.7 & 20.9 & 1.1 & 20.9 \\
+%   Ga6 & $^{69}$Ga & 22.7 & 0.2 & 20.8 & 21.0 & 26.1 & 64 & 21.8 & 2.0 & 21.9 & 24.8 & 2.3 & 24.9 \\
+
+\begin{table}[htbp]
+\centering
+\caption{Hyperfine parameters (MHz) for the 8 nuclei (\ensuremath{^{69}\mathrm{Ga}}, \ensuremath{^{14}\mathrm{N}}) with core-corrected $|A_\mathrm{iso}| \geq 15$~MHz in the Ga$_{150}$N$_{151}$ supercell (final ionic step). $A_\mathrm{iso} = \mathrm{Tr}(\mathbf{A})/3$, where $\mathbf{A}$ includes the core-corrected Fermi-contact term $A_\mathrm{tot} + A_\mathrm{1c}$; $A_c$ is the core term. $A_1$--$A_3$ are the principal values and $\theta$ is the angle of the major axis (the principal axis whose value differs most from $A_\mathrm{iso}$) from $c$. For a field along $\mathbf{n}$, $A_\parallel = \mathbf{n}\cdot\mathbf{A}\cdot\mathbf{n}$, $K = |\mathbf{A}\cdot\mathbf{n}|$ and $A_\perp = (K^2 - A_\parallel^2)^{1/2}$.}
+\label{tab:hf_summary}
+\small
+\setlength{\tabcolsep}{3.8pt}
+\begin{tabular}{llrrrrrrrrrrrr}
+\toprule
+ & & & & \multicolumn{3}{c}{Principal values} & & \multicolumn{3}{c}{$\mathbf{B}\parallel c$} & \multicolumn{3}{c}{$\mathbf{B}\parallel a$} \\
+\cmidrule(lr){5-7} \cmidrule(lr){9-11} \cmidrule(lr){12-14}
+Atom & Nucleus & $A_\mathrm{iso}$ & $A_c$ & $A_1$ & $A_2$ & $A_3$ & $\theta$ ($^\circ$) &
+$A_\parallel$ & $A_\perp$ & $K$ & $A_\parallel$ & $A_\perp$ & $K$ \\
+\midrule
+N1 & $^{14}$N & 15.6 & $-$21.8 & $-$7.1 & $-$6.1 & 60.1 & 63 & 7.3 & 27.1 & 28.1 & $-$4.9 & 10.3 & 11.4 \\
+N2 & $^{14}$N & 17.0 & $-$22.4 & $-$6.3 & $-$5.4 & 62.6 & 45 & 28.0 & 34.3 & 44.3 & $-$4.0 & 11.1 & 11.8 \\
+Ga1 & $^{69}$Ga & 100.0 & 0.7 & 82.6 & 85.9 & 131.4 & 22 & 124.5 & 16.9 & 125.7 & 89.6 & 14.1 & 90.7 \\
+Ga2 & $^{69}$Ga & 87.7 & 0.6 & 73.9 & 75.5 & 113.6 & 63 & 82.0 & 16.0 & 83.5 & 77.3 & 8.0 & 77.7 \\
+Ga3 & $^{69}$Ga & 55.3 & 0.4 & 44.5 & 46.2 & 75.2 & 88 & 45.9 & 1.3 & 46.0 & 68.3 & 12.7 & 69.5 \\
+Ga4 & $^{69}$Ga & 70.4 & 0.5 & 57.8 & 59.7 & 93.8 & 66 & 64.5 & 13.1 & 65.8 & 86.3 & 14.6 & 87.5 \\
+Ga5 & $^{69}$Ga & 22.3 & 0.2 & 20.5 & 20.7 & 25.6 & 63 & 21.6 & 2.0 & 21.7 & 20.9 & 1.1 & 20.9 \\
+Ga6 & $^{69}$Ga & 22.7 & 0.2 & 20.8 & 21.0 & 26.1 & 64 & 21.8 & 2.0 & 21.9 & 24.8 & 2.3 & 24.9 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\end{document}
